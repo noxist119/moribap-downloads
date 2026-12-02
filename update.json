@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "versionName": "0.2.75-beta",
-  "versionCode": 78,
+  "versionName": "0.2.76-beta",
+  "versionCode": 79,
   "packageName": "com.moribap.preview",
-  "apkUrl": "https://github.com/noxist119/moribap-downloads/releases/download/v0.2.75-beta/moribap-0.2.75-beta.apk",
-  "sha256": "b0bb3a1ba99ffe2e9169dc1e3ae1f5b47a3b38c5bbcee9d223f939530b5b1e3e"
+  "apkUrl": "https://github.com/noxist119/moribap-downloads/releases/download/v0.2.76-beta/moribap-0.2.76-beta.apk",
+  "sha256": "9e1df4d9266ba39a68ca3a9ba6a1be650bd778b4a8b43d404e353a391e764739"
 }
